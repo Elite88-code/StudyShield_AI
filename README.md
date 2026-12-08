@@ -136,7 +136,7 @@ StudyShield AI is an ongoing project. Its features and detection capabilities ma
 
 ## 👨‍💻 Developer
 
-**Elite88-code**
+**NightCipher**
 
 Built with a passion for AI, computer science, and smarter digital experiences.
 
