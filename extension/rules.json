@@ -1,0 +1,35 @@
+{
+    "always_block": [
+        "facebook.com",
+        "www.facebook.com",
+        "instagram.com",
+        "www.instagram.com",
+        "tiktok.com",
+        "www.tiktok.com",
+        "x.com",
+        "twitter.com",
+        "reddit.com",
+        "netflix.com",
+        "primevideo.com",
+        "spotify.com",
+        "discord.com",
+        "web.whatsapp.com"
+    ],
+
+    "always_allow": [
+        "google.com",
+        "www.google.com",
+        "chat.openai.com",
+        "github.com",
+        "stackoverflow.com",
+        "geeksforgeeks.org",
+        "w3schools.com",
+        "docs.python.org",
+        "cp-algorithms.com"
+    ],
+
+    "ai_check": [
+        "youtube.com",
+        "www.youtube.com"
+    ]
+}
